@@ -1,4 +1,4 @@
-<!-- BORRADOR: la licencia la confirma el fundador (regla 3: términos). Al aprobarla, este archivo se reemplaza por el texto legal completo de https://creativecommons.org/licenses/by/4.0/legalcode.es -->
+<!-- CC BY 4.0 aprobada por el fundador (chat, 2026-12-04). Antes de hacer público el repo, reemplazar por el texto legal completo de https://creativecommons.org/licenses/by/4.0/legalcode.es -->
 
 # Licencia
 
