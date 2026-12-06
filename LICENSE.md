@@ -1,8 +1,8 @@
-<!-- CC BY 4.0 aprobada por el fundador (chat, 2026-12-04). Antes de hacer público el repo, reemplazar por el texto legal completo de https://creativecommons.org/licenses/by/4.0/legalcode.es -->
-
 # Licencia
 
 El contenido de este repositorio se publica bajo la licencia **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**: https://creativecommons.org/licenses/by/4.0/deed.es
+
+Texto legal: en español, https://creativecommons.org/licenses/by/4.0/legalcode.es · el oficial en inglés, en [LICENSE](LICENSE).
 
 Además, puedes copiar, usar y modificar los prompts y las hojas de ejemplo en tus proyectos sin citar la fuente.
 
