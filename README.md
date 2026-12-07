@@ -10,6 +10,7 @@ Cada video tiene su carpeta. Abre la del video que estás viendo y síguela al m
 |---|---|---|---|
 | WhatsApp con IA + Chatwoot y Evolution API | un WhatsApp que atiende, consulta existencias y envía la cotización en PDF | Chatwoot, Evolution API, Automatizaciones, Odoo | [abrir](whatsapp-ia-chatwoot-evolution/) |
 | Facturación electrónica DIAN en Odoo 20 Community | factura y nota crédito electrónicas en modo Demostración, con el módulo de la OCA portado a Odoo 20 por tu agente | Odoo 20 | [abrir](facturacion-dian-odoo20-community/) |
+| Facturación electrónica CFDI 4.0 (México) en Odoo 20 Community | factura y nota de crédito timbradas en el ambiente de pruebas de un PAC, con el módulo de la OCA portado a Odoo 20 por tu agente | Odoo 20 | [abrir](facturacion-cfdi-mexico-odoo20-community/) |
 
 ## Antes de empezar cualquier tutorial
 
