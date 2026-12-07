@@ -173,6 +173,8 @@ class L10nCoDianSelfService(models.AbstractModel):
             body = self._build_wcf_body(action_url, zip_name, zip_b64, journal)
         else:
             body = xml_content
+        if isinstance(body, bytes):
+            body = body.decode("utf-8")
 
         soap_envelope = self.env["ir.qweb"]._render(
             "l10n_co_electronic_invoice_self.dian_soap_envelope",
@@ -183,7 +185,7 @@ class L10nCoDianSelfService(models.AbstractModel):
                 "created": created_time,
                 "expires": expires_time,
                 "action": action_url,
-                "body": body,
+                "body": Markup(body),
             },
         )
         signed_soap = signer._envelope_sign(str(soap_envelope))

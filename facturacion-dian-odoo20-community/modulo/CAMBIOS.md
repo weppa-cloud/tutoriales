@@ -14,6 +14,7 @@ Base: OCA/l10n-colombia, rama `19.0`, commit `00cf6ed1` (2026-04-03), módulos `
 | La dirección de la empresa del informe está en `web.company_address_list` | Se cambió la herencia del PDF |
 | `_get_last_sequence_domain` devuelve un objeto `SQL`, no `(where, params)` | Se reescribió el filtro por tipo de documento con `SQL` |
 | Los adjuntos no tienen `datas`; se usa `raw` (bytes) | Se cambió en el envío, la firma y el ZIP |
+| QWeb ya no procesa `t-raw`: el `<soap:Body>` del sobre para la DIAN salía **vacío** (en Demostración no se nota porque no se envía) | El sobre usa `t-out` y el cuerpo va como `Markup` |
 | La imagen `odoo:20` no trae `xmlsig` ni `xmltodict` | Van en `lib/` y `__init__.py` las agrega al `sys.path` |
 
 ## Un error del módulo original (también en la 19.0)
@@ -26,5 +27,8 @@ En **modo Demostración**, la respuesta simulada de la DIAN traía un CUFE inven
 - Factura `SETP990000000` y nota crédito `NC1` aceptadas en Demostración, con XML firmado y AttachedDocument.
 - El CUFE recalculado con la fórmula del Anexo Técnico (SHA-384) coincide con el `cbc:UUID` del XML y con el de la factura.
 - PDF con QR, CUFE, resolución, régimen y responsabilidades.
+- (2026-12-07) El sobre SOAP firmado de `SendTestSetAsync` y `SendBillSync` se arma con el método WCF, el ZIP del XML en `contentFile` y la firma WS-Security. Se armó, no se envió.
 
 **No probado:** los modos Habilitación y Producción contra la DIAN real, el documento soporte, la exportación ni los eventos RADIAN.
+
+Versión para la OCA (sin `lib/`, dependencias por pip): [OCA/l10n-colombia#33](https://github.com/OCA/l10n-colombia/pull/33).

@@ -440,7 +440,7 @@ class L10nCoRadianEventWizard(models.TransientModel):
                 "created": created_time,
                 "expires": expires_time,
                 "action": action,
-                "body": zip_content,
+                "body": Markup(zip_content),
             },
         )
 
