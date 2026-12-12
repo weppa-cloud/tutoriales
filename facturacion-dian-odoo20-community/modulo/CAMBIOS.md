@@ -15,6 +15,7 @@ Base: OCA/l10n-colombia, rama `19.0`, commit `00cf6ed1` (2026-04-03), módulos `
 | `_get_last_sequence_domain` devuelve un objeto `SQL`, no `(where, params)` | Se reescribió el filtro por tipo de documento con `SQL` |
 | Los adjuntos no tienen `datas`; se usa `raw` (bytes) | Se cambió en el envío, la firma y el ZIP |
 | QWeb ya no procesa `t-raw`: el `<soap:Body>` del sobre para la DIAN salía **vacío** (en Demostración no se nota porque no se envía) | El sobre usa `t-out` y el cuerpo va como `Markup` |
+| `_name_search` ya no decide la búsqueda por nombre: al escribir, la actividad económica (CIIU) mostraba los 503 códigos y «Responsabilidades» daba error | Los dos modelos declaran `_rec_names_search` y `_compute_display_name` |
 | La imagen `odoo:20` no trae `xmlsig` ni `xmltodict` | Van en `lib/` y `__init__.py` las agrega al `sys.path` |
 
 ## Un error del módulo original (también en la 19.0)
@@ -28,6 +29,7 @@ En **modo Demostración**, la respuesta simulada de la DIAN traía un CUFE inven
 - El CUFE recalculado con la fórmula del Anexo Técnico (SHA-384) coincide con el `cbc:UUID` del XML y con el de la factura.
 - PDF con QR, CUFE, resolución, régimen y responsabilidades.
 - (2026-12-07) El sobre SOAP firmado de `SendTestSetAsync` y `SendBillSync` se arma con el método WCF, el ZIP del XML en `contentFile` y la firma WS-Security. Se armó, no se envió.
+- (2026-12-12) Instalación limpia: buscar `4752` devuelve un código, `ferreter` devuelve tres y `R-99` devuelve «R-99-PN No aplica – Otros *». La factura de prueba sigue aceptada en Demostración.
 
 **No probado:** los modos Habilitación y Producción contra la DIAN real, el documento soporte, la exportación ni los eventos RADIAN.
 
