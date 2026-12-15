@@ -367,7 +367,7 @@ Para facturar de verdad te falta esto, en este orden:
 | 1 | **Registrarte** como facturador y elegir el modo «Software propio». De ahí salen el ID y el Pin reales del software | [Portal de habilitación](https://catalogo-vpfe-hab.dian.gov.co/User/Login) |
 | 2 | **Tu certificado de firma digital**, de una entidad acreditada por la ONAC. El gratuito de la DIAN no sirve aquí: solo funciona en su solución gratuita | [Directorio de la ONAC](https://onac.org.co/directorio-de-acreditados/) |
 | 3 | **Cargar el certificado y su clave privada** en Odoo, tú mismo. Nunca los pegues en el chat de tu agente | Odoo: «Ajustes» → «Certificados» |
-| 4 | **Pasar el set de pruebas** de la DIAN: 8 facturas, 1 nota débito y 1 nota crédito, firmadas con tu certificado | Odoo, en modo «Habilitación» |
+| 4 | **Pasar el set de pruebas** de la DIAN: 8 facturas, 1 nota débito y 1 nota crédito, firmadas con tu certificado. Confirma la cantidad en tu portal: las páginas de la DIAN no la muestran todas igual | Odoo, en modo «Habilitación» |
 | 5 | **Registrar la fecha de inicio** de operación. Ese día el RUT se actualiza solo con la responsabilidad 52 | Portal de habilitación |
 | 6 | **Pedir tu numeración real** y asociar el prefijo a tu software | MUISCA y portal de la DIAN |
 | 7 | **Cambiar el diario** a modo «Producción», con esa numeración | Odoo, pestaña «DIAN - Modo de Operación» |
