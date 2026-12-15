@@ -372,6 +372,26 @@ Para facturar de verdad te falta esto, en este orden:
 | 6 | **Pedir tu numeración real** y asociar el prefijo a tu software | MUISCA y portal de la DIAN |
 | 7 | **Cambiar el diario** a modo «Producción», con esa numeración | Odoo, pestaña «DIAN - Modo de Operación» |
 
+### El certificado: de la entidad a tu Odoo
+
+**Con la entidad**
+
+1. Abre el [directorio de la ONAC](https://onac.org.co/directorio-de-acreditados/) y filtra por «ECD», Entidades de Certificación Digital.
+2. Pide a una de ellas un certificado de firma digital para **facturación electrónica de la DIAN con software propio**, a nombre de tu empresa y con su NIT.
+3. Antes de pagar, confirma dos cosas: que te entregan un **archivo** con su clave privada (`.p12` o `.pfx`, o `.pem` con la clave aparte) y cuánto dura. Si solo lo entregan en un token físico o en la nube, este módulo no lo puede usar: firma con la clave guardada en Odoo.
+4. Guarda el archivo y su contraseña en un lugar seguro.
+
+**En Odoo**, en tu instalación definitiva y no en el Lab:
+
+1. Abre «Ajustes» y busca `Certificados`. Entra a «Certificados» y pulsa «Nuevo».
+2. Ponle un nombre y sube el archivo en «Certificado».
+3. Si es `.p12` o `.pfx`, escribe su contraseña en «Contraseña del certificado». Si es `.pem`, elige o crea la «Clave privada» con su archivo.
+4. Guarda. Comprueba que muestre las fechas de vigencia, que tenga «Clave privada» y que no salga un aviso de error.
+
+Al pasar el diario a «Habilitación» o «Producción», el módulo busca solo un certificado vigente de esa empresa. Si no lo encuentra, dice «No se encontró certificado válido para firmar el XML».
+
+Estos pasos salen del código de Odoo 20 y del módulo, leído el 2026-12-15. No los hicimos con un certificado real.
+
 **Este módulo no se ha probado en los modos Habilitación ni Producción.** Los pasos ante la DIAN salen de sus páginas oficiales; no los hicimos. Antes de empezar, revísalos con tu contador.
 
 Fuentes, leídas el 2026-12-15: [requisitos para ser facturador electrónico](https://micrositios.dian.gov.co/sistema-de-facturacion-electronica/requerimientos-para-ser-facturador-electronico/), [registro y set de pruebas](https://www.dian.gov.co/impuestos/factura-electronica/Documents/Registro_y_seleccion_modo_de_operacion_Facturacion_Electronica_DIAN.pdf#page=10) y [certificado gratuito](https://www.dian.gov.co/impuestos/factura-electronica/Documents/Capacitacion_solicitud_certificados_digitales.pdf#page=11).
