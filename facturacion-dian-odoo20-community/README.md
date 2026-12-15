@@ -2,7 +2,7 @@
 
 ▶️ **Video:** https://youtu.be/oPYyhHM3yjw (21:09 min)
 
-Al terminar tienes un Odoo 20 Community en la nube, con el módulo de la DIAN instalado por tu agente, y una factura de prueba aceptada, con su CUFE y su código QR. Todo es en modo **Demostración**: no se envía nada a la DIAN. No uses tu NIT real ni tu certificado.
+Al terminar tienes un Odoo 20 Community en la nube, con el módulo de la DIAN instalado por tu agente, y una factura de prueba aceptada, con su CUFE y su código QR. Todo es en modo **Demostración**: no se envía nada a la DIAN. No uses tu NIT real ni tu certificado. [Qué falta para facturar de verdad](#qué-falta-para-facturar-de-verdad).
 
 El ejemplo es una ferretería inventada. Los datos están abajo, para copiar.
 
@@ -354,11 +354,27 @@ Si aun así el agente pide permiso para algo de eso, responde:
 
 El detalle completo está en [modulo/CAMBIOS.md](modulo/CAMBIOS.md). Si quieres aprender más sobre importar módulos, escríbelo en los comentarios del video.
 
-## Después de la prueba
+## Qué falta para facturar de verdad
 
 *Minuto 20:36 del video*
 
-Para facturar de verdad necesitas la habilitación ante la DIAN, con tu NIT y tu certificado. Este tutorial no la cubre y el módulo no se ha probado en los modos Habilitación ni Producción. Empieza por el [sitio de factura electrónica de la DIAN](https://micrositios.dian.gov.co/sistema-de-facturacion-electronica/factura-electronica/) y su [portal de habilitación](https://catalogo-vpfe-hab.dian.gov.co/User/Login).
+**¿Y el certificado?** En modo Demostración no necesitas el tuyo. El módulo trae uno de prueba, firma con él y no envía nada a la DIAN. Esa factura no tiene validez.
+
+Para facturar de verdad te falta esto, en este orden:
+
+| # | Qué falta | Dónde se hace |
+|---|---|---|
+| 1 | **Registrarte** como facturador y elegir el modo «Software propio». De ahí salen el ID y el Pin reales del software | [Portal de habilitación](https://catalogo-vpfe-hab.dian.gov.co/User/Login) |
+| 2 | **Tu certificado de firma digital**, de una entidad acreditada por la ONAC. El gratuito de la DIAN no sirve aquí: solo funciona en su solución gratuita | [Directorio de la ONAC](https://onac.org.co/directorio-de-acreditados/) |
+| 3 | **Cargar el certificado y su clave privada** en Odoo, tú mismo. Nunca los pegues en el chat de tu agente | Odoo: «Ajustes» → «Certificados» |
+| 4 | **Pasar el set de pruebas** de la DIAN: 8 facturas, 1 nota débito y 1 nota crédito, firmadas con tu certificado | Odoo, en modo «Habilitación» |
+| 5 | **Registrar la fecha de inicio** de operación. Ese día el RUT se actualiza solo con la responsabilidad 52 | Portal de habilitación |
+| 6 | **Pedir tu numeración real** y asociar el prefijo a tu software | MUISCA y portal de la DIAN |
+| 7 | **Cambiar el diario** a modo «Producción», con esa numeración | Odoo, pestaña «DIAN - Modo de Operación» |
+
+**Este módulo no se ha probado en los modos Habilitación ni Producción.** Los pasos ante la DIAN salen de sus páginas oficiales; no los hicimos. Antes de empezar, revísalos con tu contador.
+
+Fuentes, leídas el 2026-12-15: [requisitos para ser facturador electrónico](https://micrositios.dian.gov.co/sistema-de-facturacion-electronica/requerimientos-para-ser-facturador-electronico/), [registro y set de pruebas](https://www.dian.gov.co/impuestos/factura-electronica/Documents/Registro_y_seleccion_modo_de_operacion_Facturacion_Electronica_DIAN.pdf#page=10) y [certificado gratuito](https://www.dian.gov.co/impuestos/factura-electronica/Documents/Capacitacion_solicitud_certificados_digitales.pdf#page=11).
 
 ## Enlaces del video
 
