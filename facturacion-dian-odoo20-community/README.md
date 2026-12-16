@@ -364,7 +364,7 @@ Para facturar de verdad te falta esto, en este orden:
 
 | # | Qué falta | Dónde se hace |
 |---|---|---|
-| 1 | **Registrarte** como facturador y elegir el modo «Software propio». De ahí salen el ID y el Pin reales del software | [Portal de habilitación](https://catalogo-vpfe-hab.dian.gov.co/User/Login) |
+| 1 | **Registrarte** como facturador y elegir el modo «Software propio». Ahí defines el Pin del software y el portal te da su ID | [Portal de habilitación](https://catalogo-vpfe-hab.dian.gov.co/User/Login) |
 | 2 | **Tu certificado de firma digital**, de una entidad acreditada por la ONAC. El gratuito de la DIAN no sirve aquí: solo funciona en su solución gratuita | [Directorio de la ONAC](https://onac.org.co/directorio-de-acreditados/) |
 | 3 | **Cargar el certificado y su clave privada** en Odoo, tú mismo. Nunca los pegues en el chat de tu agente | Odoo: «Ajustes» → «Certificados» |
 | 4 | **Pasar el set de pruebas** de la DIAN: 8 facturas, 1 nota débito y 1 nota crédito, firmadas con tu certificado. Confirma la cantidad en tu portal: las páginas de la DIAN no la muestran todas igual | Odoo, en modo «Habilitación» |
