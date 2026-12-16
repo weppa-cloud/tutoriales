@@ -383,14 +383,34 @@ Para facturar de verdad te falta esto, en este orden:
 
 **En Odoo**, en tu instalación definitiva y no en el Lab:
 
-1. Abre «Ajustes» y busca `Certificados`. Entra a «Certificados» y pulsa «Nuevo».
-2. Ponle un nombre y sube el archivo en «Certificado».
-3. Si es `.p12` o `.pfx`, escribe su contraseña en «Contraseña del certificado». Si es `.pem`, elige o crea la «Clave privada» con su archivo.
-4. Guarda. Comprueba que muestre las fechas de vigencia, que tenga «Clave privada» y que no salga un aviso de error.
+1. Abre el menú de aplicaciones, arriba a la izquierda, y entra a «Ajustes».
+2. En «Buscar…» escribe `Certificados`. En el bloque «Certificados y claves», pulsa «Certificados».
+3. Pulsa «Nuevo». Escribe un «Nombre» que reconozcas.
+4. En «Certificado», pulsa «Sube tu archivo» y elige tu `.p12` o `.pfx`.
+5. Escribe la «Contraseña del certificado».
+6. Pulsa el icono de la nube, «Guardar de forma manual».
 
-Al pasar el diario a «Habilitación» o «Producción», el módulo busca solo un certificado vigente de esa empresa. Si no lo encuentra, dice «No se encontró certificado válido para firmar el XML».
+**Quedó bien cuando** ves tres datos que Odoo llena solo:
 
-Estos pasos salen del código de Odoo 20 y del módulo, leído el 2026-12-15. No los hicimos con un certificado real.
+- «Nombre del asunto», con el nombre de tu empresa.
+- «Validez», con la fecha de inicio y la de fin. Es normal que el inicio salga en rojo si ya pasó.
+- «Clave privada», con un archivo terminado en `.key`. «Clave pública» puede quedar vacía.
+
+En la lista «Certificados», la casilla «Validez» sale marcada.
+
+**Si falla** con «No fue posible cargar este certificado. Es probable que el contenido o la contraseña sean incorrectos»: revisa la contraseña y el archivo. Odoo no guarda nada hasta que coincidan.
+
+**Si te dieron un `.pem` con la clave en otro archivo:**
+
+1. Sube el `.pem` en «Certificados» y guarda. «Clave privada» queda vacía.
+2. Vuelve a «Ajustes», entra a «Claves» y pulsa «Nuevo». Borra el nombre «New key» y escribe el tuyo. Sube la clave en «Archivo de clave», escribe su contraseña si tiene y guarda.
+3. Abre otra vez el certificado, elige esa clave en «Clave privada» y guarda.
+
+**Dónde se cambia el modo:** «Facturación» → «Configuración» → «Diarios» → «Ventas» → pestaña «DIAN - Modo de Operación». Ahí están «Demostración», «Habilitación» y «Producción». En Demostración el módulo firma con su certificado de prueba, no con el tuyo. No cambies el modo hasta terminar tu registro en la DIAN.
+
+Según el código del módulo, en «Habilitación» y «Producción» busca solo un certificado vigente de esa empresa. Si no lo encuentra, dice «No se encontró certificado válido para firmar el XML».
+
+La carga la hicimos en Odoo 20 el 2026-12-15 con un certificado **inventado**, `.p12` y `.pem`. No la hicimos con uno real, ni firmamos con él ante la DIAN.
 
 **Este módulo no se ha probado en los modos Habilitación ni Producción.** Los pasos ante la DIAN salen de sus páginas oficiales; no los hicimos. Antes de empezar, revísalos con tu contador.
 
