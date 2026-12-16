@@ -1,6 +1,6 @@
 # Facturación electrónica DIAN en Odoo 20 Community, con tu agente de IA
 
-▶️ **Video:** https://youtu.be/oPYyhHM3yjw (21:09 min)
+▶️ **Video:** https://youtu.be/tVK_PrtQa34 (22:18 min)
 
 Al terminar tienes un Odoo 20 Community en la nube, con el módulo de la DIAN instalado por tu agente, y una factura de prueba aceptada, con su CUFE y su código QR. Todo es en modo **Demostración**: no se envía nada a la DIAN. No uses tu NIT real ni tu certificado. [Qué falta para facturar de verdad](#qué-falta-para-facturar-de-verdad).
 
@@ -37,6 +37,7 @@ Precios de hoy: https://weppa.ai/es/precios/
 | 18:18 | Pausar el Lab | 5 |
 | 18:57 | Conectar Codex a Weppa por MCP | — |
 | 20:36 | Qué falta para facturar de verdad | — |
+| 20:51 | Elegir y cargar el certificado de firma digital en Odoo | — |
 
 El video conecta el agente al final, para quien todavía no lo tiene. Esta guía lo pone al principio: sigue las partes en orden.
 
@@ -373,6 +374,8 @@ Para facturar de verdad te falta esto, en este orden:
 | 7 | **Cambiar el diario** a modo «Producción», con esa numeración | Odoo, pestaña «DIAN - Modo de Operación» |
 
 ### El certificado: de la entidad a tu Odoo
+
+*Minuto 20:51 del video*
 
 **Con la entidad**
 
