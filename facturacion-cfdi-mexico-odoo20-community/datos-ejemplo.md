@@ -1,12 +1,17 @@
 # Datos de ejemplo · CFDI 4.0 en modo de pruebas
 
-Son los datos de prueba públicos que publica el SAT y reparte Facturama. **No tienen validez fiscal.** Úsalos solo con el modo de pruebas del PAC activado.
+Son los datos de prueba públicos que reparte Facturama. **No tienen validez fiscal.** Úsalos solo con el modo de pruebas del PAC activado.
 
 ## Certificado de sello digital (CSD) de prueba
 
 Descárgalos de Facturama: https://facturama.mx/docs/es/catalogos/csds-pruebas
 
-En el zip, carpeta **Personas Morales → EKU9003173C9**: el archivo `.cer`, el archivo `.key` y su contraseña, `12345678a`.
+En el zip: `csd-pruebas` → `Personas Morales` → `EKU9003173C9_20230517223532` → `CSD_EKU9003173C9_20230517223903`. Usa estos dos archivos, con la contraseña `12345678a`:
+
+- `CSD_Sucursal_1_EKU9003173C9_20230517_223850.cer`
+- `CSD_Sucursal_1_EKU9003173C9_20230517_223850.key`
+
+Al descomprimir puede quedar una carpeta `csd-pruebas` dentro de otra.
 
 ## Emisor
 
@@ -33,7 +38,8 @@ En el zip, carpeta **Personas Morales → EKU9003173C9**: el archivo `.cer`, el 
 
 | Campo | Valor |
 |---|---|
-| Clave de producto o servicio | `01010101` |
+| Nombre | `Servicio de prueba` |
+| Clave de producto o servicio | `01010101` (sale como «No existe en el catálogo»: es el genérico) |
 | Clave de unidad | `H87` · Pieza |
 | Precio | 100,00 MXN |
 | Impuesto | IVA 16 % (el nombre del impuesto debe contener «IVA») |
