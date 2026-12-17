@@ -1,6 +1,6 @@
 # Factura electrónica CFDI 4.0 en Odoo 20 Community, con tu agente de IA
 
-▶️ **Video:** próximamente
+▶️ **Video:** [Factura electrónica SAT en Odoo 20 Community: CFDI 4.0 de prueba](https://youtu.be/bB_4fU3QEZo)
 
 Al terminar tienes un Odoo 20 Community en la nube, con el módulo de México instalado por tu agente, y una factura de prueba timbrada: folio fiscal (UUID), IVA 16 %, sellos y un PDF con código QR.
 
