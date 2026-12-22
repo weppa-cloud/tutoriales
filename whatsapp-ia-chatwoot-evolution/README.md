@@ -18,7 +18,7 @@ El ejemplo es una panadería de prueba. Cámbiala por tu negocio.
 | Una clave de la API de OpenAI (u otro proveedor de IA) | https://platform.openai.com/api-keys |
 | Una hoja de Google con tus productos (capítulo 2) | copia [hoja-ejemplo/](hoja-ejemplo/) |
 
-**Probar gratis:** Weppa tiene un modo de prueba (Lab) para probar una app sin tarjeta: https://weppa.ai/es/docs/prueba-en-lab/. Este sistema usa cuatro apps; para dejarlo completo y encendido todo el día, se paga cada app. Precios de hoy: https://weppa.ai/es/precios/
+**Probar gratis:** Weppa tiene un modo de prueba (Lab) para probar una app sin tarjeta: https://weppa.ai/es/docs/prueba-en-lab/. Este sistema usa cuatro apps. Para dejarlo completo y encendido todo el día se pagan tres: Chatwoot, Evolution API y Odoo. Automatizaciones va incluida en tu cuenta. Precios de hoy: https://weppa.ai/es/precios/
 
 **La API de OpenAI se paga aparte** de la suscripción de ChatGPT. Sin saldo cargado, la clave no funciona.
 
@@ -45,7 +45,7 @@ No lo hagas todo el mismo día. Empieza por el capítulo 1.
 
 1. **Comprueba que tu agente ve tu cuenta.** [Prompt 1](prompts.md#prompt-1) (1:16).
 2. **Instala Chatwoot**, la bandeja donde tu equipo atiende. [Prompt 2](prompts.md#prompt-2) (1:29). Tu agente te deja un enlace al panel de Weppa: ahí ves el tamaño y el precio, y confirmas tú. La clave inicial de Chatwoot está en el panel, no en el chat.
-3. **Instala Evolution API**, el puente con WhatsApp. No está en el catálogo, así que va como app propia. [Prompt 3](prompts.md#prompt-3) (3:27). Fíjate en la fórmula: qué app, para qué, su página oficial, la versión, el nombre y «antes de crearla, dime qué vas a instalar y cuánto cuesta».
+3. **Instala Evolution API**, el puente con WhatsApp. Hoy está en el catálogo de Weppa como plantilla; en el video todavía no estaba y se instala como app propia. [Prompt 3](prompts.md#prompt-3) (3:27). Fíjate en la fórmula: qué app, para qué, su página oficial, la versión, el nombre y «antes de crearla, dime qué vas a instalar y cuánto cuesta».
 4. **Guarda las dos claves** (4:35). Tu agente no te las pide por el chat: te deja un enlace a un formulario privado de Weppa.
    - **Clave del panel de Evolution:** la inventas tú. Que sea larga, con letras y números. Anótala en un lugar seguro: con ella entras al panel de Evolution.
    - **Token de Chatwoot** (6:03): en Chatwoot, tu perfil → Configuración → Token de acceso → copiar.
