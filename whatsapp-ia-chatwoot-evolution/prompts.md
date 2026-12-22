@@ -28,7 +28,15 @@ Listo, ya la confirmé en el panel. Avísame cuando esté funcionando y dime có
 
 ## Prompt 3
 
-**Instala Evolution API como app propia** · minuto 3:27
+**Instala Evolution API** · minuto 3:27
+
+Desde que se grabó el video, Evolution API entró al catálogo de Weppa como plantilla. Usa este:
+
+```text
+Necesito conectar el WhatsApp de la panadería a Chatwoot. Instala Evolution API desde su plantilla del catálogo de Weppa, con su panel visual encendido, y llámala whatsapp-panaderia. Antes de crearla, dime qué vas a instalar y cuánto cuesta.
+```
+
+El del video, tal como se escribió:
 
 ```text
 Necesito conectar el WhatsApp de la panadería a Chatwoot. Para eso se usa Evolution API, que no está en el catálogo de Weppa. Su página es github.com/evolution-foundation/evolution-api. Instálala como app propia, versión 2.3.8, con su panel visual encendido, y llámala whatsapp-panaderia. Antes de crearla, dime qué vas a instalar y cuánto cuesta.
